@@ -6,7 +6,7 @@ Es un proyecto de demostración/aprendizaje: muestra cómo el estado del compone
 
 ![CI](https://github.com/david071197/ReactColorPickerDemo/actions/workflows/ci.yml/badge.svg)
 ![Azure Static Web Apps](https://github.com/david071197/ReactColorPickerDemo/actions/workflows/azure-static-web-apps-mango-flower-00e2aa010.yml/badge.svg)
-![React 18](https://img.shields.io/badge/React-18-61dafb)
+![React 19](https://img.shields.io/badge/React-19-61dafb)
 ![Node 22](https://img.shields.io/badge/Node.js-22-339933)
 
 ![Captura de pantalla del selector de color con la lista desplegable, los botones de color y el panel de vista previa](docs/screenshot.png)
