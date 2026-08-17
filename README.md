@@ -6,7 +6,7 @@ It is a teaching/demo project: it shows how parent state flows down to child com
 
 ![CI](https://github.com/david071197/ReactColorPickerDemo/actions/workflows/ci.yml/badge.svg)
 ![Azure Static Web Apps](https://github.com/david071197/ReactColorPickerDemo/actions/workflows/azure-static-web-apps-mango-flower-00e2aa010.yml/badge.svg)
-![React 18](https://img.shields.io/badge/React-18-61dafb)
+![React 19](https://img.shields.io/badge/React-19-61dafb)
 ![Node 22](https://img.shields.io/badge/Node.js-22-339933)
 
 ![Screenshot of the color picker showing the dropdown, the color buttons and the preview panel](docs/screenshot.png)
